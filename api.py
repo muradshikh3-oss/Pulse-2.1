@@ -1,8 +1,8 @@
 import requests
-
-API_KEY = "f56746c09d2dbf026fcba962ed70df81"
 from config import API_KEY
+
 def get_weather(city: str) -> str:
+    """Показыавет погоду"""
     url = "https://api.openweathermap.org/data/2.5/weather"
 
     params = {
@@ -24,6 +24,7 @@ def get_weather(city: str) -> str:
     return f"{city}: {temp}°C, {description}"
 
 def get_rate(base: str, target: str) -> str:
+    """Показывает курс валюты"""
     base = base.upper()
     target = target.upper()
 

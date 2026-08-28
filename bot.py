@@ -2,10 +2,8 @@ import json
 from telegram import Update
 from telegram.ext import ContextTypes, Application, CommandHandler
 from api import get_weather, get_rate
-
-data = {"notes": [], "expenses": []}
-TOKEN = "8861069162:AAHJLCsWgNYfTE7iSzPeKaPL4IyBcLPcEIo"
 from config import TOKEN
+
 data = {"notes": [], "expenses": []}
 def save_data():
     with open("data.json", "w") as f:
